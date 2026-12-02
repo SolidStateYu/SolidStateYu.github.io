@@ -481,6 +481,12 @@ lines.append("    // ===== 读书笔记（B站图文） =====")
 # 手动维护的读书分享视频（按日期倒序，新增往列表前加）
 MANUAL_READING_VIDEOS = [
     {
+        "bvid": "BV1Ej1CznE6J", "title": "《写作的力量》读书分享 2026.12",
+        "desc": "写下来这个动作，普通到小学老师每天都在教，为什么它在最绝望的人身上，起了连道理、劝告、安慰都起不了的作用？",
+        "pic": "https://i1.hdslb.com/bfs/archive/013dfdc8fe000cd82039a824cc5f9b66d6e1018d.jpg",
+        "duration": 1490, "views": 0, "date": "2026-12-02",
+    },
+    {
         "bvid": "BV1xD1sz5EnP", "title": "《无路之路》读书分享 26.11",
         "desc": "把不确定从待解决的问题，改判为生活的默认材质。",
         "pic": "https://i0.hdslb.com/bfs/archive/8b4c0106a7217ee892791bab860c8a011bc2b415.jpg",

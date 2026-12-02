@@ -245,7 +245,7 @@ const SITE_DATA = {
       bvid: "BV1ehyDzFE9N",
       title: "L2-27-流程模板",
       pic: "https://i2.hdslb.com/bfs/archive/26b7b121f39e5e325fd29ae90830747a616db359.jpg",
-      duration: 261, views: 15, date: "2026-11-23",
+      duration: 261, views: 16, date: "2026-11-23",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -420,7 +420,7 @@ const SITE_DATA = {
       bvid: "BV1e3tG6hEU9",
       title: "L3-25-缺陷生成2",
       pic: "https://i0.hdslb.com/bfs/archive/06cacf35e6f18d96d4fd0e45f36b38b11f3f5b82.jpg",
-      duration: 182, views: 34, date: "2026-09-01",
+      duration: 182, views: 35, date: "2026-09-01",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -560,7 +560,7 @@ const SITE_DATA = {
       bvid: "BV1t8WY6NEdn",
       title: "L5-02-照明寻优",
       pic: "https://i1.hdslb.com/bfs/archive/2cddfbf413eb0cac1a9bdc6614d035b96ab3a9c8.jpg",
-      duration: 195, views: 42, date: "2026-11-13",
+      duration: 195, views: 43, date: "2026-11-13",
     },
     {
       section: "ai-vision", sub: "part6", type: "video",
@@ -676,6 +676,14 @@ const SITE_DATA = {
     },
 
     // ===== 读书笔记（B站图文） =====
+    {
+      section: "reading", type: "video",
+      bvid: "BV1Ej1CznE6J",
+      title: "《写作的力量》读书分享 2026.12",
+      desc: "写下来这个动作，普通到小学老师每天都在教，为什么它在最绝望的人身上，起了连道理、劝告、安慰都起不了的作用？",
+      pic: "https://i1.hdslb.com/bfs/archive/013dfdc8fe000cd82039a824cc5f9b66d6e1018d.jpg",
+      duration: 1490, views: 0, date: "2026-12-02",
+    },
     {
       section: "reading", type: "video",
       bvid: "BV1xD1sz5EnP",
