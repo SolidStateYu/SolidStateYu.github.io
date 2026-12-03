@@ -154,7 +154,7 @@ const SITE_DATA = {
       bvid: "BV16VzrYXESJ",
       title: "L2-14-模块介绍-AI目标检测模块",
       pic: "https://i2.hdslb.com/bfs/archive/f10f98b65c6fe5968ebab04f4e651fc8285b03ad.jpg",
-      duration: 1489, views: 61, date: "2024-11-29",
+      duration: 1489, views: 62, date: "2024-11-29",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
@@ -168,7 +168,7 @@ const SITE_DATA = {
       bvid: "BV1Gck3YcEzZ",
       title: "L2-16-模块介绍-AI-OCR模块",
       pic: "https://i0.hdslb.com/bfs/archive/62abf84be34588b520a62df8200cef6af7faf492.jpg",
-      duration: 1451, views: 64, date: "2024-12-17",
+      duration: 1451, views: 65, date: "2024-12-17",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
@@ -392,7 +392,7 @@ const SITE_DATA = {
       bvid: "BV1UPY5zQExe",
       title: "L3-21-自动缺陷合成",
       pic: "https://i2.hdslb.com/bfs/archive/1a71925999ecd16f0e8ff1c80d0bd7dc487213c2.jpg",
-      duration: 690, views: 235, date: "2025-09-07",
+      duration: 690, views: 236, date: "2025-09-07",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -413,7 +413,7 @@ const SITE_DATA = {
       bvid: "BV14PtF6mEXP",
       title: "L3-24-缺陷生成",
       pic: "https://i2.hdslb.com/bfs/archive/dffe5ab2ce36a78b5026425b61e8310bd0057ce8.jpg",
-      duration: 156, views: 35, date: "2026-08-28",
+      duration: 156, views: 36, date: "2026-08-28",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -574,7 +574,7 @@ const SITE_DATA = {
       bvid: "BV1AdX8YaEyb",
       title: "案例1：CBB电容",
       pic: "https://i0.hdslb.com/bfs/archive/490df1372d1d5abc71ad264fff56a6e90dcb9970.jpg",
-      duration: 1246, views: 75, date: "2025-03-23",
+      duration: 1246, views: 76, date: "2025-03-23",
     },
     {
       section: "ai-vision", sub: "cases", type: "video",
@@ -592,6 +592,14 @@ const SITE_DATA = {
     },
 
     // ===== AI&生产力 =====
+    {
+      section: "ai-productivity", type: "video",
+      bvid: "BV1gtkCzwEfc",
+      title: "Agent Harnesses 可视化指南",
+      desc: "把同一个大模型装进不同的 harness，会得到什么样的智能体？",
+      pic: "https://i1.hdslb.com/bfs/archive/246badf0de6978acc17e195f7c18070cc415a3db.jpg",
+      duration: 1490, views: 0, date: "2026-12-03",
+    },
     {
       section: "ai-productivity", type: "video",
       bvid: "BV1n9yZztEFd",
