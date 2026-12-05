@@ -594,6 +594,14 @@ const SITE_DATA = {
     // ===== AI&生产力 =====
     {
       section: "ai-productivity", type: "video",
+      bvid: "BV1EGCKzrERF",
+      title: "SDD AI编程 · 实践篇",
+      desc: "《规范驱动开发人工智能编程》实践篇：规范长什么样、怎么写才有效、用什么工具跑、国内环境怎么适配、第一周具体干什么。",
+      pic: "https://i2.hdslb.com/bfs/archive/8b1dcf9bf5e88b761117dc5cf7c43880570b7933.jpg",
+      duration: 3545, views: 0, date: "2026-12-06",
+    },
+    {
+      section: "ai-productivity", type: "video",
       bvid: "BV1GKkYziEKY",
       title: "SDD AI编程 · 理论篇",
       desc: "《规范驱动开发（SDD）人工智能编程》教程的理论篇。",
