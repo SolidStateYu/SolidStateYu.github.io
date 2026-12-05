@@ -42,7 +42,7 @@ const SITE_DATA = {
       bvid: "BV1rXpmepEXV",
       title: "L1-2 - 解决方案Part2 - 质检AI软件",
       pic: "https://i0.hdslb.com/bfs/archive/43bd1fc67e1e1dca7ee3096a416edb3021ddaa24.jpg",
-      duration: 720, views: 177, date: "2024-08-19",
+      duration: 720, views: 178, date: "2024-08-19",
     },
     {
       section: "ai-vision", sub: "part1", type: "video",
@@ -168,7 +168,7 @@ const SITE_DATA = {
       bvid: "BV1Gck3YcEzZ",
       title: "L2-16-模块介绍-AI-OCR模块",
       pic: "https://i0.hdslb.com/bfs/archive/62abf84be34588b520a62df8200cef6af7faf492.jpg",
-      duration: 1451, views: 65, date: "2024-12-17",
+      duration: 1451, views: 66, date: "2024-12-17",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
@@ -392,7 +392,7 @@ const SITE_DATA = {
       bvid: "BV1UPY5zQExe",
       title: "L3-21-自动缺陷合成",
       pic: "https://i2.hdslb.com/bfs/archive/1a71925999ecd16f0e8ff1c80d0bd7dc487213c2.jpg",
-      duration: 690, views: 236, date: "2025-09-07",
+      duration: 690, views: 237, date: "2025-09-07",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -546,7 +546,7 @@ const SITE_DATA = {
       bvid: "BV1AaoXBhEy2",
       title: "L4-12-离线测试",
       pic: "https://i2.hdslb.com/bfs/archive/96c981b5e6b729dd81a72e5dc32d97fc643de3f4.jpg",
-      duration: 1588, views: 41, date: "2026-04-25",
+      duration: 1588, views: 42, date: "2026-04-25",
     },
     {
       section: "ai-vision", sub: "part5", type: "video",
@@ -560,14 +560,14 @@ const SITE_DATA = {
       bvid: "BV1t8WY6NEdn",
       title: "L5-02-照明寻优",
       pic: "https://i1.hdslb.com/bfs/archive/2cddfbf413eb0cac1a9bdc6614d035b96ab3a9c8.jpg",
-      duration: 195, views: 43, date: "2026-11-13",
+      duration: 195, views: 44, date: "2026-11-13",
     },
     {
       section: "ai-vision", sub: "part6", type: "video",
       bvid: "BV1XAYq6rEVd",
       title: "L6-01-介绍",
       pic: "https://i0.hdslb.com/bfs/archive/d63744e44df603fa7192c583f4b0055d2941bb50.jpg",
-      duration: 631, views: 134, date: "2026-09-16",
+      duration: 631, views: 135, date: "2026-09-16",
     },
     {
       section: "ai-vision", sub: "cases", type: "video",
@@ -592,6 +592,14 @@ const SITE_DATA = {
     },
 
     // ===== AI&生产力 =====
+    {
+      section: "ai-productivity", type: "video",
+      bvid: "BV1GKkYziEKY",
+      title: "SDD AI编程 · 理论篇",
+      desc: "《规范驱动开发（SDD）人工智能编程》教程的理论篇。",
+      pic: "https://i2.hdslb.com/bfs/archive/2b76bd8337d3cc4c75298e2f25c8f8da19bc75b9.jpg",
+      duration: 1757, views: 0, date: "2026-12-05",
+    },
     {
       section: "ai-productivity", type: "video",
       bvid: "BV1gtkCzwEfc",

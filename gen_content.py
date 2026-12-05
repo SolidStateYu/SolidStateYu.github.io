@@ -452,6 +452,7 @@ def card_js(c):
 
 # AI&生产力 5 个（手动数据，保留）
 AI_PRODUCTIVITY = [
+    ("BV1GKkYziEKY", "SDD AI编程 · 理论篇", "《规范驱动开发（SDD）人工智能编程》教程的理论篇。", "https://i2.hdslb.com/bfs/archive/2b76bd8337d3cc4c75298e2f25c8f8da19bc75b9.jpg", 1757, 0, "2026-12-05"),
     ("BV1gtkCzwEfc", "Agent Harnesses 可视化指南", "把同一个大模型装进不同的 harness，会得到什么样的智能体？", "https://i1.hdslb.com/bfs/archive/246badf0de6978acc17e195f7c18070cc415a3db.jpg", 1490, 0, "2026-12-03"),
     ("BV1n9yZztEFd", "墨水屏工作原理与驱动解读", "墨水屏（E-Ink）的工作原理与驱动方式解读，完整实录。", "https://i0.hdslb.com/bfs/archive/7d010757295363f71d76fb7b9146d448c07453e7.jpg", 2364, 0, "2026-11-24"),
     ("BV1Ebsb6VEad", "Harness 工程：Agent 优先世界的开发实践", "OpenAI 2026 年 2 月发布的《Harness engineering》解读：三人团队五个月写出约 100 万行代码，人工手写 0 行——当 agent 能写所有代码时，工程师干什么？", "https://i2.hdslb.com/bfs/archive/b9d9f205d04a0c7ed39704a7966160d219811a65.jpg", 799, 133, "2026-11-19"),
