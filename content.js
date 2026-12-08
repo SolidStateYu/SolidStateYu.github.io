@@ -49,7 +49,7 @@ const SITE_DATA = {
       bvid: "BV1YMWaecEAW",
       title: "L1-2 - 解决方案Part3 - 质检生产软件",
       pic: "https://i1.hdslb.com/bfs/archive/75dbd1ee43cd9140440ffc028404e7eb23a9c413.jpg",
-      duration: 801, views: 161, date: "2024-08-21",
+      duration: 801, views: 162, date: "2024-08-21",
     },
     {
       section: "ai-vision", sub: "part1", type: "video",
@@ -245,7 +245,14 @@ const SITE_DATA = {
       bvid: "BV1ehyDzFE9N",
       title: "L2-27-流程模板",
       pic: "https://i2.hdslb.com/bfs/archive/26b7b121f39e5e325fd29ae90830747a616db359.jpg",
-      duration: 261, views: 16, date: "2026-11-23",
+      duration: 261, views: 17, date: "2026-11-23",
+    },
+    {
+      section: "ai-vision", sub: "part2", type: "video",
+      bvid: "BV1SrCczLERR",
+      title: "L2-28-后台可视化焕新",
+      pic: "https://i2.hdslb.com/bfs/archive/153df59942353f074ee814a60c71c9e7cf8d08dc.jpg",
+      duration: 331, views: 9, date: "2026-12-08",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -301,7 +308,7 @@ const SITE_DATA = {
       bvid: "BV1wpjizwESD",
       title: "L3-08-分类训练",
       pic: "https://i2.hdslb.com/bfs/archive/f1af4734c0a79244403fb7d3cd5c74996f91648d.jpg",
-      duration: 835, views: 343, date: "2025-05-28",
+      duration: 835, views: 344, date: "2025-05-28",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -322,7 +329,7 @@ const SITE_DATA = {
       bvid: "BV1jeNXzBEGh",
       title: "L3-11-分类主动学习",
       pic: "https://i1.hdslb.com/bfs/archive/1230b54fd07f55f801bdbff6dd5f82e2edfec8d7.jpg",
-      duration: 1057, views: 121, date: "2025-06-22",
+      duration: 1057, views: 122, date: "2025-06-22",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -350,7 +357,7 @@ const SITE_DATA = {
       bvid: "BV1Yng8z2E6w",
       title: "L3-15-分割标记管理",
       pic: "https://i2.hdslb.com/bfs/archive/331bde093e7de25305525571d7653b88bd9e36a5.jpg",
-      duration: 1365, views: 289, date: "2025-07-20",
+      duration: 1365, views: 290, date: "2025-07-20",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
