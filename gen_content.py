@@ -484,6 +484,12 @@ lines.append("    // ===== 读书笔记（B站图文） =====")
 # 手动维护的读书分享视频（按日期倒序，新增往列表前加）
 MANUAL_READING_VIDEOS = [
     {
+        "bvid": "BV1hzmUzoENx", "title": "《如何修炼你的理论思维能力》读书笔记 2612",
+        "desc": "理论不是空谈，而是让熟悉的世界重新变得可疑的随身的工具箱。",
+        "pic": "https://i1.hdslb.com/bfs/archive/99eec60ba297731813f837eac186884e8a64299b.jpg",
+        "duration": 1277, "views": 1, "date": "2026-12-16",
+    },
+    {
         "bvid": "BV1Ej1CznE6J", "title": "《写作的力量》读书分享 2026.12",
         "desc": "写下来这个动作，普通到小学老师每天都在教，为什么它在最绝望的人身上，起了连道理、劝告、安慰都起不了的作用？",
         "pic": "https://i1.hdslb.com/bfs/archive/013dfdc8fe000cd82039a824cc5f9b66d6e1018d.jpg",
