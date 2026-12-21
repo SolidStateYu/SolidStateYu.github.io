@@ -484,6 +484,12 @@ lines.append("    // ===== 读书笔记（B站图文） =====")
 # 手动维护的读书分享视频（按日期倒序，新增往列表前加）
 MANUAL_READING_VIDEOS = [
     {
+        "bvid": "BV1feSczkE3W", "title": "《专注的艺术》读书分享 26.12",
+        "desc": "专注的艺术，是配置人生资源的能力，让注意力的流向，与你想成为的人保持一致。",
+        "pic": "https://i2.hdslb.com/bfs/archive/a1938ed2dbb0df89dad8890d880e82fe0937ea2d.jpg",
+        "duration": 1301, "views": 0, "date": "2026-12-21",
+    },
+    {
         "bvid": "BV1hzmUzoENx", "title": "《如何修炼你的理论思维能力》读书笔记 2612",
         "desc": "理论不是空谈，而是让熟悉的世界重新变得可疑的随身的工具箱。",
         "pic": "https://i1.hdslb.com/bfs/archive/99eec60ba297731813f837eac186884e8a64299b.jpg",

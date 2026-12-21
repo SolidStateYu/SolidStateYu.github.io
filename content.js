@@ -28,7 +28,7 @@ const SITE_DATA = {
       bvid: "BV1yZeAe8Ezk",
       title: "L1-1 - 概述",
       pic: "https://i1.hdslb.com/bfs/archive/ed8cd49dc5e6e21024acddaf18b445aba054f80a.jpg",
-      duration: 1490, views: 407, date: "2024-08-15",
+      duration: 1490, views: 408, date: "2024-08-15",
     },
     {
       section: "ai-vision", sub: "part1", type: "video",
@@ -245,21 +245,21 @@ const SITE_DATA = {
       bvid: "BV1ehyDzFE9N",
       title: "L2-27-流程模板",
       pic: "https://i2.hdslb.com/bfs/archive/26b7b121f39e5e325fd29ae90830747a616db359.jpg",
-      duration: 261, views: 19, date: "2026-11-23",
+      duration: 261, views: 20, date: "2026-11-23",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
       bvid: "BV1SrCczLERR",
       title: "L2-28-后台可视化焕新",
       pic: "https://i2.hdslb.com/bfs/archive/153df59942353f074ee814a60c71c9e7cf8d08dc.jpg",
-      duration: 331, views: 39, date: "2026-12-08",
+      duration: 331, views: 41, date: "2026-12-08",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
       bvid: "BV1avUazJEB2",
       title: "L2-29-生产状态看板",
       pic: "https://i2.hdslb.com/bfs/archive/255cd2502d90facd7da19762d9bb1a9fb59dbe87.jpg",
-      duration: 262, views: 1, date: "2026-12-18",
+      duration: 262, views: 42, date: "2026-12-18",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -469,14 +469,14 @@ const SITE_DATA = {
       bvid: "BV14ast6HEwP",
       title: "L3-30-训练参数快照功能",
       pic: "https://i2.hdslb.com/bfs/archive/3fc619283e8bb2c911a4a7477d4da39472d1366f.jpg",
-      duration: 110, views: 38, date: "2026-11-19",
+      duration: 110, views: 39, date: "2026-11-19",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
       bvid: "BV1dryVzoEtx",
       title: "L3-31-一键部署",
       pic: "https://i1.hdslb.com/bfs/archive/23595d54a4693a6b95929f09cbd0d0cafa9a650a.jpg",
-      duration: 64, views: 65, date: "2026-11-22",
+      duration: 64, views: 66, date: "2026-11-22",
     },
     {
       section: "ai-vision", sub: "part4", type: "video",
@@ -602,7 +602,7 @@ const SITE_DATA = {
       bvid: "BV1JzZUY9Etf",
       title: "案例3：铜箔外观检",
       pic: "https://i0.hdslb.com/bfs/archive/8db497fd65ad8c9055706b7a5bde6c692b30f806.jpg",
-      duration: 701, views: 149, date: "2025-04-03",
+      duration: 701, views: 150, date: "2025-04-03",
     },
 
     // ===== AI&生产力 =====
@@ -714,6 +714,14 @@ const SITE_DATA = {
     },
 
     // ===== 读书笔记（B站图文） =====
+    {
+      section: "reading", type: "video",
+      bvid: "BV1feSczkE3W",
+      title: "《专注的艺术》读书分享 26.12",
+      desc: "专注的艺术，是配置人生资源的能力，让注意力的流向，与你想成为的人保持一致。",
+      pic: "https://i2.hdslb.com/bfs/archive/a1938ed2dbb0df89dad8890d880e82fe0937ea2d.jpg",
+      duration: 1301, views: 0, date: "2026-12-21",
+    },
     {
       section: "reading", type: "video",
       bvid: "BV1hzmUzoENx",
