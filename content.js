@@ -35,35 +35,35 @@ const SITE_DATA = {
       bvid: "BV1kfWAeYEGr",
       title: "L1-2 - 解决方案Part1 - 先进光学",
       pic: "https://i0.hdslb.com/bfs/archive/2d37a476b19a00cb009a7dc0cc6944ddaf0f640c.jpg",
-      duration: 940, views: 254, date: "2024-08-18",
+      duration: 940, views: 255, date: "2024-08-18",
     },
     {
       section: "ai-vision", sub: "part1", type: "video",
       bvid: "BV1rXpmepEXV",
       title: "L1-2 - 解决方案Part2 - 质检AI软件",
       pic: "https://i0.hdslb.com/bfs/archive/43bd1fc67e1e1dca7ee3096a416edb3021ddaa24.jpg",
-      duration: 720, views: 180, date: "2024-08-19",
+      duration: 720, views: 183, date: "2024-08-19",
     },
     {
       section: "ai-vision", sub: "part1", type: "video",
       bvid: "BV1YMWaecEAW",
       title: "L1-2 - 解决方案Part3 - 质检生产软件",
       pic: "https://i1.hdslb.com/bfs/archive/75dbd1ee43cd9140440ffc028404e7eb23a9c413.jpg",
-      duration: 801, views: 163, date: "2024-08-21",
+      duration: 801, views: 164, date: "2024-08-21",
     },
     {
       section: "ai-vision", sub: "part1", type: "video",
       bvid: "BV1MiWJeWEHW",
       title: "L1-2 - 解决方案Part4 - 质检分析软件",
       pic: "https://i2.hdslb.com/bfs/archive/a1a8f9b9d2f8d9848d1ab6c8e7151f8c3e70a871.jpg",
-      duration: 891, views: 188, date: "2024-08-23",
+      duration: 891, views: 189, date: "2024-08-23",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
       bvid: "BV1JinoeMEJD",
       title: "L2-1 - 安装与快速开始",
       pic: "https://i2.hdslb.com/bfs/archive/9c35b1f30a9ee9b8f2a29ad32af0612f410db7e6.jpg",
-      duration: 1968, views: 155, date: "2024-08-31",
+      duration: 1968, views: 156, date: "2024-08-31",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
@@ -84,7 +84,7 @@ const SITE_DATA = {
       bvid: "BV1XgtVeDEhe",
       title: "L2-4 - 模块介绍-可视化",
       pic: "https://i1.hdslb.com/bfs/archive/9c268fb90ccd18e718c4211e81edeed6c33ea25f.jpg",
-      duration: 1199, views: 84, date: "2024-09-18",
+      duration: 1199, views: 85, date: "2024-09-18",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
@@ -105,7 +105,7 @@ const SITE_DATA = {
       bvid: "BV17b2iYXEVr",
       title: "L2-7 - 模块介绍-函数模块",
       pic: "https://i1.hdslb.com/bfs/archive/9075f0bda80b6265169a61746f87da1f81b8a036.jpg",
-      duration: 1101, views: 89, date: "2024-10-13",
+      duration: 1101, views: 90, date: "2024-10-13",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
@@ -196,7 +196,7 @@ const SITE_DATA = {
       bvid: "BV1iywEekEra",
       title: "L2-20-模块介绍-缺陷使用与销毁",
       pic: "https://i1.hdslb.com/bfs/archive/e863afb5d4f3ab216f9f8249c95dc20182593449.jpg",
-      duration: 2363, views: 63, date: "2025-01-17",
+      duration: 2363, views: 64, date: "2025-01-17",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
@@ -252,14 +252,14 @@ const SITE_DATA = {
       bvid: "BV1SrCczLERR",
       title: "L2-28-后台可视化焕新",
       pic: "https://i2.hdslb.com/bfs/archive/153df59942353f074ee814a60c71c9e7cf8d08dc.jpg",
-      duration: 331, views: 41, date: "2026-12-08",
+      duration: 331, views: 42, date: "2026-12-08",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
       bvid: "BV1avUazJEB2",
       title: "L2-29-生产状态看板",
       pic: "https://i2.hdslb.com/bfs/archive/255cd2502d90facd7da19762d9bb1a9fb59dbe87.jpg",
-      duration: 262, views: 42, date: "2026-12-18",
+      duration: 262, views: 43, date: "2026-12-18",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -280,7 +280,7 @@ const SITE_DATA = {
       bvid: "BV1yzLQzrEh4",
       title: "L3-03-分类标注",
       pic: "https://i0.hdslb.com/bfs/archive/39d9c0c9d7f1cae78956c9e3efc81d926293c3bd.jpg",
-      duration: 678, views: 91, date: "2025-04-26",
+      duration: 678, views: 92, date: "2025-04-26",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -406,7 +406,7 @@ const SITE_DATA = {
       bvid: "BV1UPY5zQExe",
       title: "L3-21-自动缺陷合成",
       pic: "https://i2.hdslb.com/bfs/archive/1a71925999ecd16f0e8ff1c80d0bd7dc487213c2.jpg",
-      duration: 690, views: 237, date: "2025-09-07",
+      duration: 690, views: 238, date: "2025-09-07",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -441,7 +441,7 @@ const SITE_DATA = {
       bvid: "BV1RDtd6XE4n",
       title: "L3-26-标注一致性检查",
       pic: "https://i1.hdslb.com/bfs/archive/0b57400d4ccdc115d905f37ae1a12882234da428.jpg",
-      duration: 350, views: 32, date: "2026-09-03",
+      duration: 350, views: 33, date: "2026-09-03",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -462,21 +462,21 @@ const SITE_DATA = {
       bvid: "BV1siWH6hEg1",
       title: "L3-29-金线数据处理",
       pic: "https://i1.hdslb.com/bfs/archive/392b2746f1e7ce61a01cd4c2499c535663ee20a9.jpg",
-      duration: 549, views: 34, date: "2026-11-08",
+      duration: 549, views: 35, date: "2026-11-08",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
       bvid: "BV14ast6HEwP",
       title: "L3-30-训练参数快照功能",
       pic: "https://i2.hdslb.com/bfs/archive/3fc619283e8bb2c911a4a7477d4da39472d1366f.jpg",
-      duration: 110, views: 39, date: "2026-11-19",
+      duration: 110, views: 40, date: "2026-11-19",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
       bvid: "BV1dryVzoEtx",
       title: "L3-31-一键部署",
       pic: "https://i1.hdslb.com/bfs/archive/23595d54a4693a6b95929f09cbd0d0cafa9a650a.jpg",
-      duration: 64, views: 66, date: "2026-11-22",
+      duration: 64, views: 67, date: "2026-11-22",
     },
     {
       section: "ai-vision", sub: "part4", type: "video",
@@ -574,7 +574,7 @@ const SITE_DATA = {
       bvid: "BV1t8WY6NEdn",
       title: "L5-02-照明寻优",
       pic: "https://i1.hdslb.com/bfs/archive/2cddfbf413eb0cac1a9bdc6614d035b96ab3a9c8.jpg",
-      duration: 195, views: 45, date: "2026-11-13",
+      duration: 195, views: 46, date: "2026-11-13",
     },
     {
       section: "ai-vision", sub: "part6", type: "video",
@@ -680,6 +680,14 @@ const SITE_DATA = {
     },
 
     // ===== 生活VLOG（B站合集「四季」） =====
+    {
+      section: "vlog", type: "video",
+      bvid: "BV1yTUrzbEzf",
+      title: "冬至.雪花/白色.时间的片段",
+      desc: "冬至：雪花与白色，时间的片段。",
+      pic: "https://i2.hdslb.com/bfs/archive/ab41c467b1ccf2b675dad5ff171c76ebb993309f.jpg",
+      duration: 98, views: 0, date: "2026-12-22",
+    },
     {
       section: "vlog", type: "video",
       bvid: "BV1vbpc6QENh",

@@ -463,6 +463,7 @@ AI_PRODUCTIVITY = [
     ("BV1Df9FBnEUF", "AI编程实践", "AI 编程实践分享，完整实录。", "https://i1.hdslb.com/bfs/archive/d0952aba281162116bde92db61758dea092cbc4e.jpg", 3924, 141, "2026-04-02"),
 ]
 VLOG = [
+    ("BV1yTUrzbEzf", "冬至.雪花/白色.时间的片段", "冬至：雪花与白色，时间的片段。", "https://i2.hdslb.com/bfs/archive/ab41c467b1ccf2b675dad5ff171c76ebb993309f.jpg", 98, 0, "2026-12-22"),
     ("BV1vbpc6QENh", "秋季.山峦/索道.YORI.Lofi", "秋季：山峦与索道，配上 YORI 的 Lofi。", "https://i1.hdslb.com/bfs/archive/063414db79c2935cc56eb2bc7ecdf1a46449ecef.jpg", 441, 14, "2026-10-06"),
     ("BV1vCus6pEUk", "立秋.花花/果实.YURI.Lofi", "四季：从立夏到立秋。", "https://i0.hdslb.com/bfs/archive/34a17e3b3e3666dc6e1692eac999fda0857ec14e.jpg", 102, 15, "2026-08-07"),
     ("BV1oSRMBpEeq", "立夏.灰色/绿色.YURI.Lofi", "灰色退去，绿色登场～", "https://i2.hdslb.com/bfs/archive/c878aa1bdd0f60a63ec6749c2c3d959831ea24c7.jpg", 70, 22, "2026-05-05"),
