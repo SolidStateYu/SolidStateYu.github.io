@@ -452,6 +452,7 @@ def card_js(c):
 
 # AI&生产力 5 个（手动数据，保留）
 AI_PRODUCTIVITY = [
+    ("BV1JJ2MzsEYu", "A社官方FDE落地手册", "为什么一个智能体原型几天就能跑起来，送进生产却要几个月？官方把这套做法拆成五阶段十三步，再配上四份专题。", "https://i0.hdslb.com/bfs/archive/d90b3617f02e0a999eeb59e418305ea6c16750e1.jpg", 2776, 0, "2026-12-29"),
     ("BV1EGCKzrERF", "SDD AI编程 · 实践篇", "《规范驱动开发人工智能编程》实践篇：规范长什么样、怎么写才有效、用什么工具跑、国内环境怎么适配、第一周具体干什么。", "https://i2.hdslb.com/bfs/archive/8b1dcf9bf5e88b761117dc5cf7c43880570b7933.jpg", 3545, 0, "2026-12-06"),
     ("BV1GKkYziEKY", "SDD AI编程 · 理论篇", "《规范驱动开发（SDD）人工智能编程》教程的理论篇。", "https://i2.hdslb.com/bfs/archive/2b76bd8337d3cc4c75298e2f25c8f8da19bc75b9.jpg", 1757, 0, "2026-12-05"),
     ("BV1gtkCzwEfc", "Agent Harnesses 可视化指南", "把同一个大模型装进不同的 harness，会得到什么样的智能体？", "https://i1.hdslb.com/bfs/archive/246badf0de6978acc17e195f7c18070cc415a3db.jpg", 1490, 0, "2026-12-03"),

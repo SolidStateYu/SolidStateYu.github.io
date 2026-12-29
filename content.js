@@ -84,7 +84,7 @@ const SITE_DATA = {
       bvid: "BV1XgtVeDEhe",
       title: "L2-4 - 模块介绍-可视化",
       pic: "https://i1.hdslb.com/bfs/archive/9c268fb90ccd18e718c4211e81edeed6c33ea25f.jpg",
-      duration: 1199, views: 85, date: "2024-09-18",
+      duration: 1199, views: 86, date: "2024-09-18",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
@@ -140,7 +140,7 @@ const SITE_DATA = {
       bvid: "BV18iUYYMEtt",
       title: "L2-12-模块介绍-AI分类模块",
       pic: "https://i1.hdslb.com/bfs/archive/ac5643d6cd20f88c64bcfc77805bb51936bc3c54.jpg",
-      duration: 1567, views: 73, date: "2024-11-16",
+      duration: 1567, views: 74, date: "2024-11-16",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
@@ -245,21 +245,21 @@ const SITE_DATA = {
       bvid: "BV1ehyDzFE9N",
       title: "L2-27-流程模板",
       pic: "https://i2.hdslb.com/bfs/archive/26b7b121f39e5e325fd29ae90830747a616db359.jpg",
-      duration: 261, views: 21, date: "2026-11-23",
+      duration: 261, views: 22, date: "2026-11-23",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
       bvid: "BV1SrCczLERR",
       title: "L2-28-后台可视化焕新",
       pic: "https://i2.hdslb.com/bfs/archive/153df59942353f074ee814a60c71c9e7cf8d08dc.jpg",
-      duration: 331, views: 42, date: "2026-12-08",
+      duration: 331, views: 44, date: "2026-12-08",
     },
     {
       section: "ai-vision", sub: "part2", type: "video",
       bvid: "BV1avUazJEB2",
       title: "L2-29-生产状态看板",
       pic: "https://i2.hdslb.com/bfs/archive/255cd2502d90facd7da19762d9bb1a9fb59dbe87.jpg",
-      duration: 262, views: 44, date: "2026-12-18",
+      duration: 262, views: 47, date: "2026-12-18",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -364,7 +364,7 @@ const SITE_DATA = {
       bvid: "BV1Yng8z2E6w",
       title: "L3-15-分割标记管理",
       pic: "https://i2.hdslb.com/bfs/archive/331bde093e7de25305525571d7653b88bd9e36a5.jpg",
-      duration: 1365, views: 290, date: "2025-07-20",
+      duration: 1365, views: 291, date: "2025-07-20",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -434,7 +434,7 @@ const SITE_DATA = {
       bvid: "BV1e3tG6hEU9",
       title: "L3-25-缺陷生成2",
       pic: "https://i0.hdslb.com/bfs/archive/06cacf35e6f18d96d4fd0e45f36b38b11f3f5b82.jpg",
-      duration: 182, views: 35, date: "2026-09-01",
+      duration: 182, views: 36, date: "2026-09-01",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -469,7 +469,7 @@ const SITE_DATA = {
       bvid: "BV14ast6HEwP",
       title: "L3-30-训练参数快照功能",
       pic: "https://i2.hdslb.com/bfs/archive/3fc619283e8bb2c911a4a7477d4da39472d1366f.jpg",
-      duration: 110, views: 45, date: "2026-11-19",
+      duration: 110, views: 47, date: "2026-11-19",
     },
     {
       section: "ai-vision", sub: "part3", type: "video",
@@ -483,7 +483,7 @@ const SITE_DATA = {
       bvid: "BV1Y7STzmE54",
       title: "L3-32-标注操作优化",
       pic: "https://i2.hdslb.com/bfs/archive/29c9f207c9a1fb1af73c39505732c79baa56c61c.jpg",
-      duration: 183, views: 0, date: "2026-12-25",
+      duration: 183, views: 63, date: "2026-12-25",
     },
     {
       section: "ai-vision", sub: "part4", type: "video",
@@ -613,6 +613,14 @@ const SITE_DATA = {
     },
 
     // ===== AI&生产力 =====
+    {
+      section: "ai-productivity", type: "video",
+      bvid: "BV1JJ2MzsEYu",
+      title: "A社官方FDE落地手册",
+      desc: "为什么一个智能体原型几天就能跑起来，送进生产却要几个月？官方把这套做法拆成五阶段十三步，再配上四份专题。",
+      pic: "https://i0.hdslb.com/bfs/archive/d90b3617f02e0a999eeb59e418305ea6c16750e1.jpg",
+      duration: 2776, views: 0, date: "2026-12-29",
+    },
     {
       section: "ai-productivity", type: "video",
       bvid: "BV1EGCKzrERF",
