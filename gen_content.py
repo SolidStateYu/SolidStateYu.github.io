@@ -486,6 +486,12 @@ lines.append("    // ===== 读书笔记（B站图文） =====")
 # 手动维护的读书分享视频（按日期倒序，新增往列表前加）
 MANUAL_READING_VIDEOS = [
     {
+        "bvid": "BV1Ka2azeEKn", "title": "《系统论》读书27.01",
+        "desc": "一般系统论、信息论、控制论、耗散结构论、协同学、超循环理论、突变论、混沌理论和分形理论，各管一类系统/机制；系统论不是又一门具体科学，而是把各门科学连起来的桥，它把各种系统概括成一套世界观、八条原理与五条规律，形成一种看世界的基本方式，谓之哲学。",
+        "pic": "https://i0.hdslb.com/bfs/archive/1e96041f14b9ac1a5ed8089271973e4c6b7e7f92.jpg",
+        "duration": 3385, "views": 36, "date": "2027-01-01",
+    },
+    {
         "bvid": "BV1feSczkE3W", "title": "《专注的艺术》读书分享 26.12",
         "desc": "专注的艺术，是配置人生资源的能力，让注意力的流向，与你想成为的人保持一致。",
         "pic": "https://i2.hdslb.com/bfs/archive/a1938ed2dbb0df89dad8890d880e82fe0937ea2d.jpg",
