@@ -35,7 +35,7 @@ const SITE_DATA = {
       bvid: "BV1kfWAeYEGr",
       title: "L1-2 - 解决方案Part1 - 先进光学",
       pic: "https://i0.hdslb.com/bfs/archive/2d37a476b19a00cb009a7dc0cc6944ddaf0f640c.jpg",
-      duration: 940, views: 255, date: "2024-08-18",
+      duration: 940, views: 256, date: "2024-08-18",
     },
     {
       section: "ai-vision", sub: "part1", type: "video",
@@ -483,7 +483,14 @@ const SITE_DATA = {
       bvid: "BV1Y7STzmE54",
       title: "L3-32-标注操作优化",
       pic: "https://i2.hdslb.com/bfs/archive/29c9f207c9a1fb1af73c39505732c79baa56c61c.jpg",
-      duration: 183, views: 67, date: "2026-12-25",
+      duration: 183, views: 68, date: "2026-12-25",
+    },
+    {
+      section: "ai-vision", sub: "part3", type: "video",
+      bvid: "BV1vFm3zfERG",
+      title: "L3-33-失效诊断工具",
+      pic: "https://i0.hdslb.com/bfs/archive/2da51cb7d6d47fb01e2c6aac649fb6c4c2e8dbe5.jpg",
+      duration: 226, views: 0, date: "2027-01-02",
     },
     {
       section: "ai-vision", sub: "part4", type: "video",
